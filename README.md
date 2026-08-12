@@ -18,4 +18,4 @@ It creates common corporate username patterns (and optional extended variants) w
 
 ### Basic
 ```bash
-python3 username_generator.py users.txt > wordlist.txt
+python3 username_generator.py --all users.txt > wordlist.txt
